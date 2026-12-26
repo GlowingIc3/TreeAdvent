@@ -16,5 +16,39 @@
         <button id="clickbutton">leave a message!</button>
         <button id="cancelbutton" class="outline" hidden>cancel :[</button>
 
+        <dialog id="writeBox">
+            <form id="form">
+                <h2>send me a message!</h2>
+
+                <p>Pick your item:</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="ornament.png" checked><img src="ornament.png" alt="Ornament"></label>
+                    <label><input type="radio" name="gift" value="another star.png"><img src="another star.png" alt="Star"></label>
+                    <label><input type="radio" name="gift" value="present box.png"><img src="present box.png" alt="Gift"></label>
+                </div>
+
+                <label for="nameInput">your name</label>
+                <input id="nameInput" type="text" maxlength="30" required>
+
+                <label for="messageInput">your message</label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+
+                <p class="note">anyone who visit this web can see it</p>
+
+                <button type="submit">hang item on tree</button>
+                <button type="button" id="formCancel" class="outline">cancel</button>
+            </form>
+        </dialog>
+
+        <dialog id="readBox">
+            <img id="readGift" alt="" width="80">
+            <p id="readMessage"></p>
+            <p id="readName" class="note"></p>
+            <button id="closeButton" class="outline">close</button>
+        </dialog>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
     </body>
 </html>
