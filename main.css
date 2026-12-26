@@ -1,0 +1,59 @@
+body {
+    background-color: #11396d;
+    color : #ffffff;
+    text-align: center;
+    font-family: "Comic-neue", cursive;
+    font-size: 15px;
+    padding: 16px;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+button {
+    border-radius: 9999px;
+    background: whitesmoke;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 20px;
+    font-family: "Comic-neue", cursive;
+
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
